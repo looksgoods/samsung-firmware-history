@@ -1,16 +1,16 @@
 # Samsung Galaxy firmware build history (FirmwareIndex.com)
 
 Every firmware build Samsung's public update servers (FUS) report for Galaxy phones, tablets and watches,
-per model code and region code (CSC). Updated weekly; this version: December 22, 2026.
+per model code and region code (CSC). Updated weekly; this version: December 27, 2026.
 
 | File | Rows | Content |
 |---|---|---|
-| `builds.csv.gz` | 877,457 | One row per model code, region and build |
+| `builds.csv.gz` | 879,433 | One row per model code, region and build |
 | `regions.csv` | 241 | CSC code to country or carrier |
 | `security-update-lag-by-region.csv` | 123 | Days each region trails the first region, security updates December 2025 to November 2026 |
-| `patch-arrival-by-month.csv` | 2,911 | Per security patch month (June 2026 to December 2026) and model code: first build with that patch level or newer |
+| `patch-arrival-by-month.csv` | 3,166 | Per security patch month (June 2026 to December 2026) and model code: first build with that patch level or newer |
 
-Coverage: 2,669 model codes, 232 region codes, release dates up to December 22, 2026; 4,451 rows are beta builds.
+Coverage: 2,669 model codes, 232 region codes, release dates up to December 24, 2026; 4,456 rows are beta builds.
 On Hugging Face the files are in `data/`.
 
 ## Columns of builds.csv
@@ -50,6 +50,14 @@ Columns: `patch_month`, `model`, `device`, `first_build_date` (first region, UTC
 - Region lists per model were discovered by probing; a region may be missing.
 - Release dates are the server's dates, not the day an update reached a given phone.
 
+## Reports and tables built on this data
+
+- [Samsung Patch Rollout Report](https://firmwareindex.com/samsung-security-update/#reports): one fixed edition per patch month, with charts, uncertainty and CSV
+- [Samsung patch delay by carrier and country, Q3 2026](https://firmwareindex.com/samsung-patch-delay-report/2026-q3/)
+- [Samsung CSC codes](https://firmwareindex.com/regions/): country or carrier and firmware group per code, CSV
+- [Samsung update policy by model](https://firmwareindex.com/samsung-update-policy/): promised updates and end dates per device family, CSV
+- [Methodology](https://firmwareindex.com/methodology/): sources, checks and known gaps
+
 ## Where else
 
 Per-model pages, updated daily: https://firmwareindex.com/ (e.g. https://firmwareindex.com/samsung/sm-s928b/) ·
@@ -57,7 +65,7 @@ JSON API: https://firmwareindex.com/open-data/ · Archived versions with DOI: ht
 
 ## Licence and citation
 
-Data: CC BY 4.0. Cite as: FirmwareIndex.com (2026): Samsung Galaxy firmware build history, version 2026-12-22.
+Data: CC BY 4.0. Cite as: FirmwareIndex.com (2026): Samsung Galaxy firmware build history, version 2026-12-27.
 https://firmwareindex.com/
 
 FirmwareIndex.com is not affiliated with Samsung Electronics.
