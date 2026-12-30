@@ -26,7 +26,7 @@ On Hugging Face the files are in `data/`.
 | `bootloader_bit` | Bootloader (binary) revision read from the build number; unreliable for models before about 2016 |
 | `android`, `os_name` | Android major version as reported by Samsung |
 | `build_year`, `build_month` | Compile month encoded in the build number |
-| `release_date` | Date Samsung's server reports for the build (UTC) |
+| `release_date` | Date Samsung's server reports for the build, converted from Korean time to UTC. Often one day before the Korean date shown on firmwareindex.com. Versions from January 2027 on use the Korean date |
 
 ## Method
 
@@ -40,7 +40,7 @@ Model codes are regional hardware variants, so a US carrier is compared with oth
 
 `patch-arrival-by-month.csv`: one row per security patch month and model code that has received a build with that
 patch level or a newer one. The patch level comes from Samsung's own release notes per build, not from the build number.
-Columns: `patch_month`, `model`, `device`, `first_build_date` (first region, UTC), `days_after_1st`, `first_csc`, `pda`,
+Columns: `patch_month`, `model`, `device`, `first_build_date` (first region, converted to UTC, see `release_date`), `days_after_1st`, `first_csc`, `pda`,
 `regions_with_patch`. Beta builds are left out. Live version: https://firmwareindex.com/samsung-security-update/
 
 ## Limits
